@@ -7,6 +7,7 @@ import {
   DribbbleLogo,
   GithubLogo,
 } from "@phosphor-icons/react";
+import { BOOKING_URL } from "@/lib/booking";
 
 const links = {
   Services: [
@@ -27,7 +28,7 @@ const links = {
   ],
   Connect: [
     { label: "Contact us", href: "#contact" },
-    { label: "Book a call", href: "#contact" },
+    { label: "Book a call", href: BOOKING_URL },
     { label: "support@devlyncs.com", href: "mailto:support@devlyncs.com" },
   ],
   Legal: [

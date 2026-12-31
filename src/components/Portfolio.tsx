@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion, useInView } from "framer-motion";
 import { ArrowUpRight } from "@phosphor-icons/react";
 import ProjectModal, { type Project } from "./ProjectModal";
+import { BOOKING_URL } from "@/lib/booking";
 
 // ─── Project data ────────────────────────────────────────────────────────────
 
@@ -454,7 +455,7 @@ export default function Portfolio() {
             </div>
 
             <motion.a
-              href="#contact"
+              href={BOOKING_URL}
               initial={{ opacity: 0, y: 16 }}
               animate={titleInView ? { opacity: 1, y: 0 } : {}}
               transition={{
