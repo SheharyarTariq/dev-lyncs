@@ -10,6 +10,7 @@ import {
 import { ArrowRight } from "@phosphor-icons/react";
 
 const navLinks = [
+  { label: "Podcast", href: "#podcast" },
   { label: "Work", href: "#portfolio" },
   { label: "Services", href: "#services" },
   { label: "Process", href: "#process" },

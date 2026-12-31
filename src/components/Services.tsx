@@ -6,6 +6,18 @@ import { ArrowRight } from "@phosphor-icons/react";
 
 const services = [
   {
+    title: "Podcast Service",
+    tagline: "Podcast Service",
+    description:
+      "Guest booking, platform recording, editing, publishing, account management, and help running ads — your whole podcast, handled by one team.",
+    image:
+      "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=1280&h=480&fit=crop&q=80",
+    accent: "teal",
+    span: "lg:col-span-12",
+    height: "h-64",
+    href: "#podcast",
+  },
+  {
     title: "Web Design",
     tagline: "Web Design",
     description:
@@ -157,7 +169,7 @@ function ServiceCard({
             </p>
 
             <a
-              href="#contact"
+              href={service.href ?? "#contact"}
               className="group/btn inline-flex items-center gap-2 text-sm font-semibold text-teal-600 hover:text-teal-700 transition-colors"
             >
               Learn more

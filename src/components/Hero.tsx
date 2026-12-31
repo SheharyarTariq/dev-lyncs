@@ -3,7 +3,7 @@
 import { useRef, useEffect, Suspense, useState } from "react";
 import Image from "next/image";
 import { motion, useMotionValue, useTransform, useSpring } from "framer-motion";
-import { ArrowRight, Star, Users, Trophy } from "@phosphor-icons/react";
+import { ArrowRight, Microphone, Star, Users, Trophy } from "@phosphor-icons/react";
 import * as THREE from "three";
 
 // Bubble particle system using Three.js
@@ -262,6 +262,29 @@ export default function Hero() {
         <div className="grid lg:grid-cols-[1fr_420px] xl:grid-cols-[1fr_480px] gap-12 lg:gap-20 items-center">
           {/* Left: Text content */}
           <div className="max-w-2xl">
+            {/* Podcast service announcement */}
+            <motion.a
+              href="#podcast"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: 0.7,
+                ease: [0.16, 1, 0.3, 1],
+                delay: 0.2,
+              }}
+              className="group flex w-fit items-center gap-2.5 pl-1.5 pr-4 py-1.5 rounded-full bg-ink-950 text-cream-50 text-sm font-semibold hover:bg-ink-800 transition-colors duration-300 mb-5"
+            >
+              <span className="w-7 h-7 rounded-full bg-teal-600 flex items-center justify-center flex-shrink-0">
+                <Microphone size={14} weight="fill" />
+              </span>
+              New: Devlyncs Podcast Service
+              <ArrowRight
+                size={13}
+                weight="bold"
+                className="group-hover:translate-x-0.5 transition-transform duration-300"
+              />
+            </motion.a>
+
             {/* Eyebrow tag */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}

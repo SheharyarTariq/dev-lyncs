@@ -8,6 +8,7 @@ import { ArrowRight, CheckCircle, PaperPlaneTilt } from "@phosphor-icons/react";
 // For now the form shows a success state on submit.
 
 const projectTypes = [
+  "Podcast Service",
   "Web Design",
   "Web Development",
   "UX/UI Design",

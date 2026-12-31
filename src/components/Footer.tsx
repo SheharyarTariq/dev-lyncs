@@ -10,6 +10,7 @@ import {
 
 const links = {
   Services: [
+    { label: "Podcast Service", href: "#podcast" },
     { label: "Web Design", href: "#services" },
     { label: "Web Development", href: "#services" },
     { label: "UX/UI Design", href: "#services" },

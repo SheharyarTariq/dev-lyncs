@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import Podcast from "@/components/Podcast";
 import ScrollStory from "@/components/ScrollStory";
 import Marquee from "@/components/Marquee";
 import ClientLogos from "@/components/ClientLogos";
@@ -20,6 +21,7 @@ export default function Home() {
     <main>
       <Navbar />
       <Hero />
+      <Podcast />
       <ScrollStory />
       <Marquee />
       <ClientLogos />
