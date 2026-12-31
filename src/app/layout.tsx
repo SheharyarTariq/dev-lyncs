@@ -30,6 +30,8 @@ export const metadata: Metadata = {
     "digital product design",
     "QA testing",
     "Next.js development",
+    "podcast production",
+    "podcast management",
   ],
   icons: {
     icon: "/favicon.svg",
