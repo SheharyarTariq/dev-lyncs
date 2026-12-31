@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion, useMotionValue, useTransform, useSpring } from "framer-motion";
 import { ArrowRight, Microphone, Star, Users, Trophy } from "@phosphor-icons/react";
 import * as THREE from "three";
+import { BOOKING_URL } from "@/lib/booking";
 
 // Bubble particle system using Three.js
 function BubbleCanvas() {
@@ -366,7 +367,7 @@ export default function Hero() {
               }}
               className="flex flex-wrap items-center gap-3 mb-12"
             >
-              <MagneticButton href="#contact">
+              <MagneticButton href={BOOKING_URL}>
                 Book a Call
                 <span className="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center group-hover:translate-x-0.5 group-hover:-translate-y-[1px] group-hover:scale-110 transition-transform duration-300">
                   <ArrowRight size={13} weight="bold" />

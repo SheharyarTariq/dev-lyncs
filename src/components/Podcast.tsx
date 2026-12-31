@@ -11,6 +11,7 @@ import {
   Scissors,
   UserGear,
 } from "@phosphor-icons/react";
+import { BOOKING_URL } from "@/lib/booking";
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
@@ -86,7 +87,7 @@ export default function Podcast() {
               promoting the finished episode.
             </p>
             <a
-              href="#contact"
+              href={BOOKING_URL}
               className="group inline-flex items-center gap-2 pl-5 pr-1.5 py-1.5 rounded-full bg-teal-600 text-white text-sm font-semibold hover:bg-teal-700 transition-colors duration-300 shadow-teal"
             >
               Talk about your podcast

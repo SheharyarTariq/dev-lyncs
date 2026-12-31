@@ -12,6 +12,7 @@ import { memo, useRef, useEffect } from "react";
 import { motion, useInView } from "framer-motion";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { BOOKING_URL } from "@/lib/booking";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -625,7 +626,7 @@ const ChapterCTA = memo(function ChapterCTA() {
           transition={{ duration: 0.6, delay: 0.3, ease: EASE }}
         >
           <a
-            href="#contact"
+            href={BOOKING_URL}
             className="inline-flex items-center gap-2 pl-6 pr-2 py-2 rounded-full bg-teal-600 text-white text-sm font-semibold hover:bg-teal-500 transition-colors duration-300 shadow-teal mt-4"
           >
             Book a call

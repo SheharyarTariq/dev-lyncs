@@ -14,6 +14,7 @@ import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
+import BookingModal from "@/components/BookingModal";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 export default function Home() {
@@ -36,6 +37,7 @@ export default function Home() {
       <CTA />
       <Footer />
       <WhatsAppButton />
+      <BookingModal />
     </main>
   );
 }

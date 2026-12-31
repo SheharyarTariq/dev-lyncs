@@ -8,6 +8,7 @@ import {
   useTransform,
 } from "framer-motion";
 import { ArrowRight } from "@phosphor-icons/react";
+import { BOOKING_URL } from "@/lib/booking";
 
 const navLinks = [
   { label: "Podcast", href: "#podcast" },
@@ -91,7 +92,7 @@ export default function Navbar() {
 
           {/* CTA */}
           <a
-            href="#contact"
+            href={BOOKING_URL}
             className="group hidden md:flex items-center gap-2 pl-4 pr-1.5 py-1.5 rounded-full bg-ink-950 text-cream-50 text-[13px] font-semibold hover:bg-ink-800 transition-all duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] active:scale-[0.97]"
           >
             Book a Call
@@ -154,7 +155,7 @@ export default function Navbar() {
                 </motion.a>
               ))}
               <motion.a
-                href="#contact"
+                href={BOOKING_URL}
                 onClick={() => setMenuOpen(false)}
                 initial={{ opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
